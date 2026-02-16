@@ -1,0 +1,59 @@
+.PageTitle{
+
+}
+body{
+  padding: 10px;
+  margin: 0px;
+  display: inline-block;
+  width: -webkit-fill-available;
+  place-items: unset;
+}
+.HeaderContainer{
+  border-bottom: 1px solid #8b8181;
+    width: max-content;
+    margin: auto;
+}
+.PageTitle{
+  color: #8b8181;
+    font-family: ui-monospace;
+    font-variant: all-small-caps;
+    margin: 0px;
+    padding: 0px;
+    margin-bottom: 5px;
+}
+.SubHeader{
+  padding: 10px;
+    margin: 0px;
+    font-size: 22px;
+    font-family: ui-monospace;
+    font-variant: all-small-caps;
+    margin-left: 22px;
+    margin-top: 43px;
+    text-decoration: underline;
+    color: #b9b1b1;
+}
+.eachEventDetails{
+  font-size: 13px;
+    padding: 0px;
+    margin: 0px;
+   
+    font-weight: 400;
+    font-variant: all-small-caps;
+}
+.eventDetailsContainer {
+    border: 1px solid grey;
+    width: max-content;
+    margin: 10px;
+    padding: 10px;
+    display: inline-block;
+}
+.ParentEventDiv{
+  margin-left: 23px;
+  width: -webkit-fill-available;
+}
+.eachStudentDetails{
+  font-size: 10px;
+  margin: 0px;
+  margin-left: 29px;
+  font-weight: 400;
+}
